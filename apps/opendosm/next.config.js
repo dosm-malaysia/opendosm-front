@@ -60,8 +60,13 @@ const nextConfig = {
   async redirects() {
     return [
       {
-        source: "/kawasanku/:state*",
-        destination: "/dashboard/kawasanku/:state*",
+        source: "/kawasanku/:path*",
+        destination: "https://mysubnasional.dosm.gov.my/",
+        permanent: true,
+      },
+      {
+        source: "/dashboard/kawasanku/:path*",
+        destination: "https://mysubnasional.dosm.gov.my/",
         permanent: true,
       },
     ];
